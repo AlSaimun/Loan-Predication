@@ -1,0 +1,2 @@
+Gender,Married,Dependents,Education,Self Employed,Applicant Income,Coapplicant Income,Loan Amount,Loan Amount Term,Credit History,Property Area,output,timestamp
+Male,Yes,1,Not Graduate,No,453,123,4143,123213,0,Rural,Predicted Loan Status: Not Approved,2026-01-22 01:39:22.831908
